@@ -1,0 +1,1 @@
+Here I will explain the coding style used through the OsNes Project.
